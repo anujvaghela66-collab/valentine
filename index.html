@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Amu ❤️</title>
+    <style>
+        body {
+            background-color: #ffebee;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 40px 20px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(255, 64, 129, 0.2);
+            width: 85%;
+            max-width: 350px;
+        }
+        h1 { 
+            color: #d81b60; 
+            font-size: 24px;
+            margin: 20px 0;
+        }
+        img {
+            width: 180px;
+            height: auto;
+            border-radius: 15px;
+        }
+        .button-container {
+            margin-top: 25px;
+        }
+        #yesBtn { 
+            background-color: #ff4081; 
+            color: white; 
+            padding: 15px 50px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(255, 64, 129, 0.4);
+            transition: transform 0.2s;
+        }
+        #yesBtn:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img id="gifImage" src="https://media.tenor.com/mXn_zY9S_68AAAAi/milk-and-mocha-bear-couple.gif" alt="Cute Bears">
+        
+        <h1 id="question">Amu, will you be my Valentine?</h1>
+        
+        <div class="button-container">
+            <button id="yesBtn" onclick="celebrate()">Yes!</button>
+        </div>
+    </div>
+
+    <script>
+        function celebrate() {
+            // Change Text
+            document.getElementById('question').innerHTML = "I knew it! Love you Amu! 💖✨";
+            
+            // Hide Button
+            document.querySelector('.button-container').style.display = 'none';
+            
+            // Change to Happy GIF
+            document.getElementById('gifImage').src = "https://media.tenor.com/9tIn7_FpG78AAAAi/milk-and-mocha.gif";
+        }
+    </script>
+
+</body>
+</html>
